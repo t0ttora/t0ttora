@@ -1,14 +1,8 @@
 # Profile design
 
-The profile looks like [olusemre.dev](https://www.olusemre.dev): a blue drawing mat, a white card and the workshop machine. Its sentences come from the site, so change both together.
+The profile follows [olusemre.dev](https://www.olusemre.dev): little text, a black line and a grey line, and the stickers of the site. Everything stands directly on the GitHub page, without boxes or tables.
 
-## Opening
-
-`assets/hero.webp` and `assets/hero-mobile.webp` are pictures of `design/hero.html`. To make them again, open it with `?d` at 1440 × 900 or `?m` at 712 × 1220 and take a screenshot with a transparent background. `design/machine.webp` is the machine from the site with the text of the page hidden.
-
-## Projects
-
-The six pictures are first frames of the project films on the site, 800 px wide.
+`python scripts/render_opening.py` draws the headline (light, dark and phone) and one moving sticker for each project. The movement belongs to the project: the flywheel turns while it says HOLD STILL, the ball rocks on its plate. It stops for people who prefer less motion.
 
 ## Contribution calendar
 
