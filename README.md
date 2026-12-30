@@ -1,52 +1,45 @@
 <a href="https://www.olusemre.dev">
   <picture>
-    <source media="(max-width: 600px)" srcset="./assets/hero-mobile.svg">
-    <img src="./assets/hero.svg" width="100%" alt="Oluş Emre Demir — Design. Build. Innovate.">
+    <source media="(max-width: 600px)" srcset="./assets/hero-mobile.webp">
+    <img src="./assets/hero.webp" width="100%" alt="I’m Oluş. I build products that move. I work in hardware, software and AI.">
   </picture>
 </a>
 
-[**Portfolio ↗**](https://www.olusemre.dev) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/olusemre/) &nbsp; · &nbsp; [Research journal](https://t0ttora.github.io/me492-caster-digital-twin/)
+I’m a product engineer in Istanbul with a background in mechanical engineering. I work on the whole product: the object, the software and what it is like to use them.
 
-I’m **Oluş Emre Demir**, a mechanical engineering student at **Yeditepe University**, based in Istanbul. My work connects physical products, robotics and digital experiences.
+[Portfolio](https://www.olusemre.dev) &nbsp;·&nbsp; [CV](https://www.olusemre.dev/cv) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/olusemre/)
 
-## Selected work
+## Work
 
-### [Arche — Caster-aware digital twin](https://github.com/t0ttora/me492-caster-digital-twin)
+<table>
+  <tr>
+    <td width="50%" valign="top"><a href="https://www.olusemre.dev/work/moai"><img src="./assets/moai.webp" width="100%" alt="Track 0, a small purple device with two yellow eyes"></a><br><b><a href="https://www.olusemre.dev/work/moai">mo’ai</a></b><br>An AI companion on your desktop, on your phone and in a small device you carry.</td>
+    <td width="50%" valign="top"><a href="https://www.olusemre.dev/work/octa"><img src="./assets/octa.webp" width="100%" alt="Octa, a pocket synthesizer with orange keys"></a><br><b><a href="https://www.olusemre.dev/work/octa">Octa</a></b><br>A hand-held synth you play with your fingers and shape with your wrist.</td>
+  </tr>
+  <tr>
+    <td valign="top"><a href="https://www.olusemre.dev/work/caster-twin"><img src="./assets/caster-twin.webp" width="100%" alt="A caster wheel on a round white base"></a><br><b><a href="https://www.olusemre.dev/work/caster-twin">Caster Twin</a></b><br>My graduation project: a digital twin of the one wheel a robot cannot control.</td>
+    <td valign="top"><a href="https://www.olusemre.dev/work/2yaka"><img src="./assets/2yaka.webp" width="100%" alt="The 2yaka website"></a><br><b><a href="https://www.olusemre.dev/work/2yaka">2yaka</a></b><br>A live queue and operations platform for taxi stands.</td>
+  </tr>
+  <tr>
+    <td valign="top"><a href="https://www.olusemre.dev/work/carbonring"><img src="./assets/carbonring.webp" width="100%" alt="A carbon flywheel rotor standing on its frame"></a><br><b><a href="https://www.olusemre.dev/work/carbonring">CarbonRing</a></b><br>A 25 kWh flywheel study: a carbon rim in vacuum, and everything that holds it.</td>
+    <td valign="top"><a href="https://www.olusemre.dev/work/bl01"><img src="./assets/bl01.webp" width="100%" alt="A ball on a round plate held by three legs"></a><br><b><a href="https://www.olusemre.dev/work/bl01">BL01</a></b><br>A desktop ball balancer that makes mechanics, sensing and control visible.</td>
+  </tr>
+</table>
 
-A study of passive caster dynamics, mobile robot motion and simulation-to-reality agreement. Currently in research preparation.
+[All projects](https://www.olusemre.dev/work)
 
-[Research journal ↗](https://t0ttora.github.io/me492-caster-digital-twin/) &nbsp; · &nbsp; Mechanical modeling / Robotics
+## Code you can read
 
-### [Acoustica — Room acoustics](https://github.com/t0ttora/acoustica)
-
-A terminal-based engineering tool for reverberation, room modes and acoustic treatment planning.
-
-Python / Textual / Acoustics
-
-### [Noble Intel — Logistics intelligence](https://github.com/t0ttora/intel)
-
-Maritime signal ingestion, retrieval-augmented intelligence and logistics risk analysis.
-
-Python / Data systems / RAG
+- [Gage](https://github.com/t0ttora/gage) compares a part against normal references and shows why it looks wrong.
+- [Mimo](https://github.com/t0ttora/mimo) is a local memory that knows when a preference changed, and keeps the source.
+- [Flick](https://github.com/t0ttora/flick) turns hand movements into one deliberate action in an app.
+- [Cue](https://github.com/t0ttora/cue) finds the moment in a recording from its frames and transcript.
+- [Caster Twin journal](https://t0ttora.github.io/me492-caster-digital-twin/) has the models and results of my graduation project.
+- [Acoustica](https://github.com/t0ttora/acoustica) plans room acoustics in the terminal.
 
 ## Activity
 
 <picture>
   <source media="(max-width: 600px)" srcset="./assets/contributions-mobile.svg">
-  <img src="./assets/contributions.svg" width="100%" alt="Daily contributions from public and private repositories. Only dates and anonymous counts are shown.">
+  <img src="./assets/contributions.svg" width="100%" alt="Daily contributions over the past year, public and private. Only dates and counts are shown.">
 </picture>
-
-<sub>Public and private contributions, updated daily. Private repository names and activity details stay private.</sub>
-
----
-
-[All public repositories](https://github.com/t0ttora?tab=repositories&amp;type=public) &nbsp; · &nbsp; [SHY BOI](https://github.com/t0ttora/shy_boi) &nbsp; · &nbsp; [NobleTracker](https://github.com/t0ttora/nobletracker)
-
-<details>
-<summary>Türkçe</summary>
-
-Yeditepe Üniversitesi makine mühendisliği öğrencisiyim. Mekanik tasarım, robotik ve dijital ürünler üzerine çalışıyorum.
-
-Seçilmiş çalışmalarımı yukarıda, daha geniş proje portfolyomu **[olusemre.dev](https://www.olusemre.dev/tr)** adresinde bulabilirsin. Aktivite takvimi açık ve özel depolardaki katkılarımı birlikte gösterir; özel depo adları ve çalışma ayrıntıları paylaşılmaz.
-
-</details>

@@ -8,11 +8,11 @@ import os
 from pathlib import Path
 import urllib.request
 
-INK = "#10100e"
-PAPER = "#f8f7ef"
-MUTED = "#a5a59a"
-BLUE = "#1688e8"
-LEVELS = ["#252722", "#183e5b", "#16639a", "#1688e8", "#8ecbff"]
+# The blue drawing mat of olusemre.dev, with the days as white squares on it
+MAT = "#1f8ff0"
+PAPER = "#ffffff"
+MUTED = "#d9ecff"
+LEVELS = ["#3a9df2", "#74bbf6", "#a9d5fa", "#d8edfd", "#ffffff"]
 QUERY = """query($login:String!){user(login:$login){contributionsCollection{
 hasAnyRestrictedContributions contributionCalendar{
 totalContributions weeks{contributionDays{contributionCount date weekday}}}}}}"""
@@ -106,8 +106,8 @@ def render_chart(calendar, mobile=False):
         f'<desc id="desc">{total:,} contributions over the past year, {active} active days. '
         f'Public + private activity, {days[0]["date"]} to {days[-1]["date"]}. '
         'Only daily counts are shown. Private repository names and details are never included.</desc>',
-        '<style>text{font-family:Arial,Helvetica,sans-serif}</style>',
-        f'<rect width="{width}" height="{height}" fill="{INK}"/>',
+        '<style>text{font-family:Inter,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;font-weight:500}</style>',
+        f'<rect width="{width}" height="{height}" rx="{20 if mobile else 26}" fill="{MAT}"/>',
     ]
     if mobile:
         out.extend([text(25, 43, "Contributions", 28),
